@@ -12,11 +12,15 @@ const Home = () => {
 				<Navbar/>
 				<div className="container pb-4">
 					<Jumbo/>
-					<div className="d-flex justify-content-between">
-						<Card/>
-						<Card/>
-						<Card/>
-						<Card/>
+					<div className="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+						<div className="col"><Card/></div>
+						<div className="col"><Card/></div>
+						<div className="col"><Card/></div>
+						<div className="col"><Card/></div>
+						<div className="col"><Card/></div>
+						<div className="col"><Card/></div>
+						<div className="col"><Card/></div>
+						<div className="col"><Card/></div>
 					</div>
 				</div>
 				<Footer/>
